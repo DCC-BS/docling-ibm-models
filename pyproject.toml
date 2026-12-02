@@ -64,7 +64,7 @@ dev = [
     "prek>=0.3.10",
     "ruff==0.16.10",
     "coverage~=7.6",
-    "pytest~=8.3",
+    "pytest>=8.3,<10.0",
     "pytest-cov>=6.1.1",
     "pytest-dependency~=0.6",
     "pytest-xdist~=3.3",
